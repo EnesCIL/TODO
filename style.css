@@ -1,0 +1,39 @@
+
+* { 
+    box-sizing: border-box; 
+    padding: 0;
+    margin: 0;
+}
+#wrapper {
+    width: 50%;
+    margin: auto;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 2%;
+}
+
+#btn {
+    width: 100%;
+    padding: 1% 0;
+    margin-bottom: 2%;
+    cursor: pointer;
+}
+
+#todoCards {
+  display: flex;
+  gap: 10px;
+}
+
+.todoCard{
+    position: relative;
+}
+
+
+ .delBtn {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin: 10px;
+}
